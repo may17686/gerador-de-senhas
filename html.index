@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Senhas Seguro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Gerador de Senha</h2>
+        
+        <div class="result-container">
+            <span id="password-display">S3nh4!@2026</span>
+            <button id="copy-btn" title="Copiar senha">📋</button>
+        </div>
+
+        <div class="settings">
+            <div class="setting">
+                <label>Comprimento da senha</label>
+                <div class="length-control">
+                    <input type="range" id="length-slider" min="6" max="30" value="12">
+                    <span id="length-value">12</span>
+                </div>
+            </div>
+
+            <div class="setting">
+                <label>
+                    <input type="checkbox" id="uppercase" checked> Incluir Letras Maiúsculas
+                </label>
+            </div>
+
+            <div class="setting">
+                <label>
+                    <input type="checkbox" id="lowercase" checked> Incluir Letras Minúsculas
+                </label>
+            </div>
+
+            <div class="setting">
+                <label>
+                    <input type="checkbox" id="numbers" checked> Incluir Números
+                </label>
+            </div>
+
+            <div class="setting">
+                <label>
+                    <input type="checkbox" id="symbols" checked> Incluir Símbolos
+                </label>
+            </div>
+        </div>
+
+        <button id="generate-btn" class="btn-large">Gerar Senha Forte</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
